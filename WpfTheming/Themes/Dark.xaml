@@ -1,0 +1,39 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Color x:Key="BackgroundColor">#FF323232</Color>
+    <Color x:Key="BorderColor">#FF0D0D0D</Color>
+    <Color x:Key="DisabledColor">#FF323232</Color>
+    <Color x:Key="FadeColor">#FF0D0D0D</Color>
+    <Color x:Key="HeaderTextColor">#FFFFFFFF</Color>
+    <Color x:Key="RichTextBoxBackgroundColor">#FF595959</Color>
+
+    <SolidColorBrush x:Key="BackgroundBrush" Color="{DynamicResource BackgroundColor}" />
+    <SolidColorBrush x:Key="BorderColorBrush" Color="{DynamicResource BorderColor}" />
+    <SolidColorBrush x:Key="DisabledBrush" Color="{DynamicResource DisabledColor}" />
+    <SolidColorBrush x:Key="FadeBrush" Color="{DynamicResource FadeColor}" />
+    <SolidColorBrush x:Key="HeaderTextBrush" Color="{DynamicResource HeaderTextColor}" />
+    <SolidColorBrush x:Key="RichTextBoxBackgroundBrush" Color="{DynamicResource RichTextBoxBackgroundColor}" />
+
+    <!--Toggle Button Colors-->
+    <LinearGradientBrush x:Key="HeaderFade" StartPoint="0.5, 0" EndPoint="0.5, 1">
+        <GradientStop Color="{DynamicResource TitleHeaderMainColor}" Offset="0" />
+        <GradientStop Color="{DynamicResource FadeColor}" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="ButtonFade" StartPoint="0.5, 0" EndPoint="0.5, 1">
+        <GradientStop Color="{DynamicResource TitleHeaderMainColor}" Offset="0" />
+        <GradientStop Color="{DynamicResource FadeColor}" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="ButtonFadeChecked" StartPoint="0.5, 0" EndPoint="0.5, 1">
+        <GradientStop Color="{DynamicResource BlueColor}" Offset="0" />
+        <GradientStop Color="{DynamicResource FadeColor}" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="ButtonFadeCheckedNull" StartPoint="0.5, 0" EndPoint="0.5, 1">
+        <GradientStop Color="{DynamicResource DisabledColor}" Offset="0" />
+        <GradientStop Color="{DynamicResource FadeColor}" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="ButtonFadeDisabled" StartPoint="0.5, 0" EndPoint="0.5, 1">
+        <GradientStop Color="{DynamicResource DisabledColor}" Offset="0" />
+        <GradientStop Color="{DynamicResource FadeColor}" Offset="1" />
+    </LinearGradientBrush>
+</ResourceDictionary>
